@@ -1,0 +1,26 @@
+header{color: rgb(168, 236, 20); background-color: rgb(71, 159, 235);}
+.div1{background-color: aliceblue;}
+nav ul li{ 
+    display:inline-block; 
+                       margin-left:15px;                              padding:10px; 
+} 
+
+
+nav ul li{ 
+    display:inline-block; 
+                       margin-left:15px;                              padding:10px; 
+} 
+ nav ul{ 
+     list-style-type:none; 
+     background-color:#000;   
+} 
+nav a{ 
+    font-size: 1.1em; 
+    color:#CCC;} 
+    a:hover{ 
+        font-size: 1.1em; 
+            color:#6CF;} 
+    li:hover{background-color: rebeccapurple;}
+
+div h2{ display:inline-block; 
+    font-family:"Trebuchet MS", Arial, Helvetica, sansserif;}
